@@ -234,7 +234,7 @@ Git
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/akshaysom21/voyage-analytics.git
+git clone https://github.com/naman39910/voyage-analytics
 cd voyage-analytics
 ```
 
@@ -736,13 +736,13 @@ joblib==1.3.2
 
 The Streamlit application is deployed publicly on Streamlit Cloud.
 
-**Live App:** [voyage-analytics.streamlit.app](https://aks21-voyage-analytics.streamlit.app/)
+**Live App:** [voyage-analytics.streamlit.app]
 
 ---
 
 ## 👤 Author
 
-**Akshay Som**
+**Naman koolwal**
 Labmentix Final Project — Productionization of ML Systems
 
 ---
