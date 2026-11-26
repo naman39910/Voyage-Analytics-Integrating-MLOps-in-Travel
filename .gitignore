@@ -241,3 +241,8 @@ models/plots/
 .ipynb_checkpoints/
 __pycache__/
 .vscode/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
